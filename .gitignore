@@ -1,0 +1,36 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+
+# ---- Virtualenv ----
+.venv/
+venv/
+env/
+
+# ---- IDE ----
+.idea/
+*.iml
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
+
+# ---- Logs / temp ----
+*.log
+*.tmp
+
+# ---- Local big binaries (your ffmpeg folder) ----
+ffmpeg-7.1.1-essentials_build/
+
+# ---- Local models / weights (often huge) ----
+models/
+*.onnx
+*.pt
+*.pth
+*.bin
+
+# ---- Optional outputs ----
+output/
+outputs/
+temp/
+cache/
